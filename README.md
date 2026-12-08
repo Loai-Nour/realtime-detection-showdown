@@ -1,4 +1,4 @@
-# [Project title]
+# Real Time Detection Showdown
 
 Computer Vision course final project, [University / course name].
 
