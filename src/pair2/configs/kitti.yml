@@ -1,0 +1,27 @@
+num_classes: 8
+HybridEncoder:
+  distill_teacher_dim: 0
+remap_mscoco_category: false
+epoches: 5
+warmup_iter: 100
+flat_epoch: 2
+no_aug_epoch: 0
+optimizer:
+  lr: 0.0001
+  params:
+    - {params: '^(?=.*backbone)(?!.*bn).*$', lr: 0.00001}
+    - {params: '^(?=.*(?:norm|bn)).*$', weight_decay: 0.0}
+RTv4Criterion:
+  losses: [mal, boxes, local]
+  distill_adaptive_params: {enabled: false}
+train_dataloader:
+  dataset:
+    transforms:
+      mosaic_prob: 0.0
+      policy:
+        epoch: [0, 3, 4]
+  collate_fn:
+    mixup_prob: 0.0
+    mixup_epochs: [0, 0]
+    stop_epoch: 5
+    base_size_repeat: null
