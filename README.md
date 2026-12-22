@@ -9,6 +9,7 @@ What does accuracy cost in model size and speed?
 ![University](https://img.shields.io/badge/E--JUST-Fall%202026-b60205)
 ![Dataset](https://img.shields.io/badge/dataset-KITTI-2ea44f)
 ![Models](https://img.shields.io/badge/models-YOLOv5%20%7C%20RT--DETRv4%20%7C%20RF--DETR-8250df)
+[![Live Demo](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Live%20Demo-ffd21e)](https://huggingface.co/spaces/MohamedF11/realtime-detection-showdown)
 
 <img src="docs/report/teaser.png" alt="Ground truth, YOLOv5s baseline and BaseECA predictions on KITTI" width="92%">
 
@@ -73,7 +74,10 @@ Full numbers: [Pair 1](results/pair1/metrics.md) · [Pair 2](results/pair2/metri
 
 ## 🖥️ Live Demo
 
-An interactive Gradio web app (`demo/app.py`) supports live image and video detection across all four YOLOv5 models with an adjustable confidence threshold.
+Try the interactive Gradio web app directly in your browser on Hugging Face Spaces:
+**[🤗 Realtime Detection Showdown](https://huggingface.co/spaces/MohamedF11/realtime-detection-showdown)**
+
+The app (`demo/app.py`) supports live image and video detection across all four YOLOv5 models with an adjustable confidence threshold. To run it locally:
 
 ```bash
 git clone [https://github.com/ultralytics/yolov5](https://github.com/ultralytics/yolov5) && cd yolov5 && git checkout 7b7e2590
