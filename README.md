@@ -70,6 +70,7 @@ Reproduction of the released checkpoints on COCO val2017: **RT-DETRv4-S 49.82 AP
 
 Full numbers: [Pair 1](results/pair1/metrics.md) · [Pair 2](results/pair2/metrics.md) · [Pair 3](results/pair3/metrics.md)
 · 📄 **Project report:** [PDF](docs/report/report.pdf) · [Word](docs/report/report.docx)
+
 ## 🖥️ Live Demo
 
 An interactive Gradio web app (`demo/app.py`) supports live image and video detection across all four YOLOv5 models with an adjustable confidence threshold.
@@ -79,11 +80,11 @@ git clone [https://github.com/ultralytics/yolov5](https://github.com/ultralytics
 pip install -r requirements.txt gradio
 # Append ECA and SE to models/common.py, place .pt weights in weights/, copy demo/app.py here
 python app.py
-
+```
 
 ## 📁 Repository layout
 
-```
+```text
 docs/            paper summaries, report (docs/report), individual reviews (docs/reviews)
 src/pair1/       YOLOv5 + ECA/SE notebooks (Kaggle)
 src/pair2/       RT-DETRv4 scripts and notebooks
