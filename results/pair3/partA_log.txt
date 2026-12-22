@@ -1,0 +1,5 @@
+AP=47.90  AP50=66.84
+images=5000
+threshold=0.001
+GPU=Tesla T4
+rfdetr=1.13.2
