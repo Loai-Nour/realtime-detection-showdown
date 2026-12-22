@@ -1,0 +1,11 @@
+{
+  "gpu": "Tesla T4",
+  "fps": 52.15145280043908,
+  "parameters": 10229429,
+  "MB": 41.472707,
+  "protocol": "FP32 deployed forward only, 640 square, batch 1, 30 warmup, 200 timed",
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "sha256": "009d822937122ccd18ad2dd3b7a4130ef86f1bbc1c0e5254b94a253894d12b1e"
+}

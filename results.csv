@@ -1,0 +1,30 @@
+```csv
+experiment,dataset,split,checkpoint,metric,value,unit,notes
+coco_eval,COCO 2017,val2017,small.pth (EMA),AP,49.82,percent,Released pretrained checkpoint evaluation; 5000 images
+coco_eval,COCO 2017,val2017,small.pth (EMA),AP50,67.12,percent,IoU threshold 0.50
+coco_eval,COCO 2017,val2017,small.pth (EMA),AP75,53.98,percent,IoU threshold 0.75
+coco_eval,COCO 2017,val2017,small.pth (EMA),AP_small,30.60,percent,Small objects
+coco_eval,COCO 2017,val2017,small.pth (EMA),AP_medium,53.43,percent,Medium objects
+coco_eval,COCO 2017,val2017,small.pth (EMA),AP_large,67.23,percent,Large objects
+coco_eval,COCO 2017,val2017,small.pth (EMA),AR_maxDets1,37.79,percent,Maximum detections 1
+coco_eval,COCO 2017,val2017,small.pth (EMA),AR_maxDets10,63.83,percent,Maximum detections 10
+coco_eval,COCO 2017,val2017,small.pth (EMA),AR_maxDets100,70.46,percent,Maximum detections 100
+coco_eval,COCO 2017,val2017,small.pth (EMA),AR_small,51.09,percent,Small objects
+coco_eval,COCO 2017,val2017,small.pth (EMA),AR_medium,75.28,percent,Medium objects
+coco_eval,COCO 2017,val2017,small.pth (EMA),AR_large,87.79,percent,Large objects
+kitti_test,KITTI,test,best_stg1.pth (EMA),AP,40.64,percent,8-class detector
+kitti_test,KITTI,test,best_stg1.pth (EMA),AP50,61.33,percent,IoU threshold 0.50
+kitti_test,KITTI,test,best_stg1.pth (EMA),AP75,45.92,percent,IoU threshold 0.75
+kitti_test,KITTI,test,best_stg1.pth (EMA),AP_small,40.20,percent,Small objects
+kitti_test,KITTI,test,best_stg1.pth (EMA),AP_medium,40.29,percent,Medium objects
+kitti_test,KITTI,test,best_stg1.pth (EMA),AP_large,50.30,percent,Large objects
+kitti_test,KITTI,test,best_stg1.pth (EMA),AR_maxDets1,36.64,percent,Maximum detections 1
+kitti_test,KITTI,test,best_stg1.pth (EMA),AR_maxDets10,58.56,percent,Maximum detections 10
+kitti_test,KITTI,test,best_stg1.pth (EMA),AR_maxDets100,65.20,percent,Maximum detections 100
+kitti_test,KITTI,test,best_stg1.pth (EMA),AR_small,58.51,percent,Small objects
+kitti_test,KITTI,test,best_stg1.pth (EMA),AR_medium,64.13,percent,Medium objects
+kitti_test,KITTI,test,best_stg1.pth (EMA),AR_large,73.53,percent,Large objects
+benchmark,N/A,N/A,deployed_model,FPS,52.15,frames_per_second,Tesla T4; FP32; 640x640; batch 1; 30 warmup; 200 timed iterations
+benchmark,N/A,N/A,deployed_model,parameters,10229429,count,Tesla T4 benchmark model
+benchmark,N/A,N/A,deployed_model,model_size,41.47,MB,Tesla T4 benchmark model
+```
