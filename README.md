@@ -11,9 +11,11 @@ What does accuracy cost in model size and speed?
 ![Models](https://img.shields.io/badge/models-YOLOv5%20%7C%20RT--DETRv4%20%7C%20RF--DETR-8250df)
 [![Live Demo](https://img.shields.io/badge/🤗%20Hugging%20Face-Live%20Demo-ffd21e)](https://huggingface.co/spaces/MohamedF11/realtime-detection-showdown)
 
-<img src="docs/report/teaser.png" alt="Ground truth, YOLOv5s baseline and BaseECA predictions on KITTI" width="92%">
+<a href="docs/Detection%20Showdown%20Poster%20A0.pdf">
+  <img src="docs/poster-a0.png" alt="Project poster: method, per-paper results, paper comparison and the unified KITTI benchmark" width="100%">
+</a>
 
-<sub>Left to right: ground truth, YOLOv5s baseline, BaseECA.</sub>
+<sub>Project poster. Click it to open the full-resolution A0 PDF.</sub>
 
 </div>
 
@@ -67,7 +69,7 @@ Reproduction of the released checkpoints on COCO val2017: **RT-DETRv4-S 49.82 AP
 
 - 📊 **Full numbers:** [Unified Common Eval](results/common_eval.md) ([CSV](results/common_eval.csv)) · [Pair 1](results/pair1/metrics.md) · [Pair 2](results/pair2/metrics.md) · [Pair 3](results/pair3/metrics.md)
 - 📄 **Project report:** [PDF](docs/report/report.pdf) · [Word](docs/report/report.docx)
-- 🖼️ **Deliverables:** [Poster (PDF)](docs/deliverables/Detection-Showdown-Unified-Poster.pdf) · [Slides (PPTX)](docs/deliverables/Real-Time-Detection-Showdown-Unified.pptx) · [2-Minute Summary Video](video/)
+- 🖼️ **Deliverables:** [Poster A0 (PDF)](docs/Detection%20Showdown%20Poster%20A0.pdf) · [Poster 16:9 (PDF)](docs/Detection%20Showdown%20Poster%2016x9.pdf) · [Slides (PPTX)](docs/deliverables/Real-Time-Detection-Showdown-Unified.pptx) · [2-Minute Summary Video](video/)
 
 ## 🖥️ Live Demo
 
@@ -88,7 +90,7 @@ python app.py
 ```text
 demo/                Gradio live demo app (app.py)
 docs/                paper summaries, report (docs/report/), reviews (docs/reviews/),
-                     poster and presentation slides (docs/deliverables/)
+                     posters (docs/), presentation slides (docs/deliverables/)
 notebooks/           unified Kaggle evaluation notebook (kitti_common_eval.ipynb)
 results/             unified benchmark (common_eval.md, common_eval.csv) and per-pair metrics/plots
 src/pair1/           YOLOv5 + ECA/SE notebooks (Kaggle)
